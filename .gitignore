@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+
+# per-instance caches written while the experiments run
+results/*/lower_bound_s/
+results/*/upper_bound_s/
+results/*/upper_bound_minority_districts/
+results/*/max_independent_set/
+results/*/interesting_s_vals/
+results/*/fixing/
+results/*/images/
+results/logs/
+
+# backups written by scripts/repair_connectivity.py
+data/tract/json/*.ORIGINAL.json

@@ -1,0 +1,11 @@
+# Python 3.10 or later. Gurobi needs a license (free for academic use).
+gurobipy>=12.0
+networkx>=3.0
+numpy
+pandas
+geopandas
+shapely>=2.0
+matplotlib
+openpyxl
+ortools>=9.11
+gerrychain>=0.3.2
