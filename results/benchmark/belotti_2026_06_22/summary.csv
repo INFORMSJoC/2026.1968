@@ -1,0 +1,2 @@
+state,level,objective,contiguity,k,L,U,n,m,B_size,B_time,hess_time,ls_time,MIP_obj,MIP_bound,MIP_time,MIP_status,MIP_nodes,callbacks,lazy_cuts
+MS,county,invpp,lcut,4,736619,744021,82,202,69,32.54,2.70,2.62,3.474645710198117,2.1516000318109594,3.75,11,994,2,0

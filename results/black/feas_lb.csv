@@ -1,0 +1,48 @@
+state,level,group,variant,r,s,status,gurobi_seconds,wall_seconds,start_s,note,timestamp
+TN,tract,black,full,2,14,infeasible,0.08,1.70,14,,2026-11-11T12:57:37
+TN,tract,black,full,2,15,infeasible,0.06,1.63,14,,2026-11-11T12:57:38
+TN,tract,black,full,2,16,infeasible,0.05,1.62,14,,2026-11-11T12:57:40
+TN,tract,black,full,2,17,infeasible,0.05,1.59,14,,2026-11-11T12:57:42
+TN,tract,black,full,2,18,infeasible,154.00,189.86,14,,2026-11-11T13:00:51
+TN,tract,black,full,2,19,infeasible,162.11,197.74,14,,2026-11-11T13:04:09
+TN,tract,black,full,2,20,infeasible,178.37,211.11,14,,2026-11-11T13:07:40
+TN,tract,black,full,2,21,infeasible,279.53,352.23,14,,2026-11-11T13:13:33
+TN,tract,black,full,2,22,infeasible,260.21,330.34,14,,2026-11-11T13:19:03
+TN,tract,black,full,2,23,infeasible,235.66,300.58,14,,2026-11-11T13:24:04
+TN,tract,black,full,2,24,infeasible,192.70,249.61,14,,2026-11-11T13:28:13
+TN,tract,black,full,2,25,infeasible,171.85,222.44,14,,2026-11-11T13:31:56
+TN,tract,black,full,2,26,infeasible,149.58,195.13,14,,2026-11-11T13:35:11
+NC,tract,black,full,1,15,time limit,3600.04,3604.31,15,,2026-11-11T13:57:41
+OH,tract,black,full,1,16,time limit,3600.03,3605.39,16,,2026-11-11T13:57:43
+NC,tract,black,full,2,15,infeasible,2.22,10.39,15,,2026-11-11T13:57:51
+OH,tract,black,full,2,16,infeasible,0.36,8.69,16,,2026-11-11T13:57:52
+OH,tract,black,full,2,17,infeasible,0.37,8.62,16,,2026-11-11T13:58:00
+OH,tract,black,full,2,18,infeasible,0.80,9.81,16,,2026-11-11T13:58:10
+OH,tract,black,full,2,19,infeasible,1.66,12.16,16,,2026-11-11T13:58:22
+OH,tract,black,full,2,20,infeasible,2.11,13.10,16,,2026-11-11T13:58:36
+OH,tract,black,full,2,21,infeasible,2.38,13.69,16,,2026-11-11T13:58:49
+OH,tract,black,full,2,22,infeasible,3.33,15.77,16,,2026-11-11T13:59:05
+OH,tract,black,full,2,23,infeasible,3.09,15.54,16,,2026-11-11T13:59:21
+TN,tract,black,full,2,27,time limit,3600.03,3640.11,14,,2026-11-11T14:35:51
+VA,tract,black,full,2,13,infeasible,3.77,10.94,13,,2026-11-11T14:36:20
+NC,tract,black,full,2,16,time limit,3600.03,3626.24,15,,2026-11-11T14:58:18
+OH,tract,black,full,2,24,time limit,3600.06,3679.68,16,,2026-11-11T15:00:40
+NC,tract,black,full,3,16,infeasible,116.83,152.42,16,,2026-11-11T15:00:50
+NC,tract,black,full,3,17,infeasible,112.82,150.42,16,,2026-11-11T15:03:20
+NC,tract,black,full,3,18,infeasible,91.27,128.58,16,,2026-11-11T15:05:29
+TX,tract,black,"x,z only",1,15,infeasible,317.70,323.97,15,,2026-11-11T15:06:41
+NC,tract,black,full,3,19,infeasible,102.42,162.95,16,,2026-11-11T15:08:12
+VA,tract,black,full,2,14,time limit,3600.05,3608.27,13,,2026-11-11T15:36:29
+LA,tract,black,full,3,14,infeasible,65.67,95.48,14,,2026-11-11T15:38:13
+TX,tract,black,"x,z only",1,16,infeasible,3480.16,3491.32,15,,2026-11-11T16:04:52
+NC,tract,black,full,3,20,time limit,3600.01,3668.03,16,,2026-11-11T16:09:20
+SC,tract,black,full,2,13,infeasible,200.03,242.46,13,,2026-11-11T16:13:41
+LA,tract,black,full,3,15,time limit,3600.02,3628.01,14,,2026-11-11T16:38:41
+MI,tract,black,full,2,15,infeasible,23.67,37.47,15,,2026-11-11T16:39:35
+TX,tract,black,"x,z only",1,17,time limit,4017.71,4114.11,15,,2026-11-11T17:13:26
+SC,tract,black,full,2,14,time limit,3600.01,3638.62,13,,2026-11-11T17:14:19
+MI,tract,black,full,2,16,time limit,3600.02,3617.53,15,,2026-11-11T17:39:53
+MS,county,black,full,1,6,feasible,2.94,3.03,6,plan verified,2026-11-11T17:40:11
+TX,tract,black,"x,z only",2,17,time limit,3600.01,3608.46,17,,2026-11-11T18:13:35
+GA,tract,black,full,7,14,time limit,3600.12,3606.21,14,,2026-11-11T18:14:46
+TX,tract,black,"x,z only",3,17,time limit,3600.01,3611.12,17,,2026-11-11T19:13:46
