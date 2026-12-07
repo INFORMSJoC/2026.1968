@@ -7,16 +7,16 @@ Computing](https://pubsonline.informs.org/journal/ijoc) under the [MIT License](
 
 The software and data in this repository are a snapshot of the software and data
 that were used in the research reported on in the paper
-[On Diameter-Bounded Compact Political Districts with Application to Majority-Minority Redistricting](https://doi.org/10.1287/ijoc.2026.968)
+[On Diameter-Bounded Compact Political Districts with Application to Majority-Minority Redistricting](https://doi.org/10.1287/ijoc.2026.1968)
 by S. Kroger, H. Validi, I. V. Hicks, and T. Perini.
 
 ## Cite
 
 To cite the contents of this repository, please cite both the paper and this repo, using their respective DOIs.
 
-https://doi.org/10.1287/ijoc.2026.968
+https://doi.org/10.1287/ijoc.2026.1968
 
-https://doi.org/10.1287/ijoc.2026.968.cd
+https://doi.org/10.1287/ijoc.2026.1968.cd
 
 Below is the BibTex for citing this snapshot of the repository.
 
@@ -26,9 +26,9 @@ Below is the BibTex for citing this snapshot of the repository.
   publisher =     {INFORMS Journal on Computing},
   title =         {{On Diameter-Bounded Compact Political Districts with Application to Majority-Minority Redistricting}},
   year =          {2026},
-  doi =           {10.1287/ijoc.2026.968.cd},
-  url =           {https://github.com/INFORMSJoC/2026.968},
-  note =          {Available for download at https://github.com/INFORMSJoC/2026.968},
+  doi =           {10.1287/ijoc.2026.1968.cd},
+  url =           {https://github.com/INFORMSJoC/2026.1968},
+  note =          {Available for download at https://github.com/INFORMSJoC/2026.1968},
 }
 ```
 
